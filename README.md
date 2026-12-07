@@ -200,6 +200,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [Hearth](https://github.com/test-zeus-ai/testzeus-hearth) - Open-source, self-hosted device farm for Kubernetes that serves Appium for Android emulators and iOS simulators.
 
 ## Cloud
+- [BenchFleet](https://benchfleet.com) - Android phones in the cloud billed by the minute, plus a Hub for your own phones; a GitHub Action starts a phone, installs your APKs and runs tests.
 - [TestMu AI](https://www.testmuai.com/lambdatest-appium/) - AI-native cloud testing platform (formerly LambdaTest), run Appium tests in parallel on real Android and iOS devices.
 
 ## Git Books
