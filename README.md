@@ -185,7 +185,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
  - [Uncover invisible changes in automated tests](https://sourcediving.com/how-to-uncover-invisible-changes-in-automated-tests-b6a5dbff564e) - By KazuCocoa
   - [Adding AI to Appium](https://medium.com/testdotai/adding-ai-to-appium-f8db38ea4fac) - By test.ai
  - [Appium MCP Setup for Coding Agents](https://momentic.ai/blog/mobile-mcp-server-setup) - Configuring Appium MCP in Claude Code, Cursor and Codex, the drivers and toolchains it needs, and how it compares with Maestro MCP and mobile-mcp.
- 
+ - [Mobile MCP Servers Compared](https://test-squad.net/blog/mobile-mcp-servers-compared) - Runs mobile-mcp, appium-mcp, Maestro MCP and Mobilewright on the same Android and iOS scenarios, three runs each, and compares pass rates, run times, screen read sizes and logs.
 
 ## Workshops
 - [Appium Workshop Selnium Conf 2016](https://github.com/isonic1/appium-workshop) - Repo for Appium Workshop at the 2016 Selenium Conference - Justin Ison.
