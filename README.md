@@ -203,6 +203,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 ## Cloud
 - [BenchFleet](https://benchfleet.com) - Android phones in the cloud billed by the minute, plus a Hub for your own phones; a GitHub Action starts a phone, installs your APKs and runs tests.
 - [TestMu AI](https://www.testmuai.com/lambdatest-appium/) - AI-native cloud testing platform (formerly LambdaTest), run Appium tests in parallel on real Android and iOS devices.
+- [TestMu AI SmartUI for Appium](https://www.testmuai.com/support/docs/smartui-appium-sdk/) - Visual regression testing for native Android and iOS apps, comparing screenshots taken during Appium tests with approved baselines.
 
 ## Git Books
 - [Appium Essentials](https://www.packtpub.com/application-development/appium-essentials/?utm_source=POD&utm_medium=referral&utm_campaign=1784392480) - Explore mobile automation with Appium and discover new ways to test native, web, and hybrid applications - Manoj Hans.
