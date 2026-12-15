@@ -235,7 +235,7 @@ Real world style mobile apps designed as practice surfaces for learning Appium a
 
 ## Tips
 
-Contribute some ;)
+- [Awesome iOS Device Automation](https://github.com/viktor-svirsky/awesome-ios-device-automation) - Open-source tools and real-device gotchas for running Appium and other automation on physical iPhones and iPads.
 
 
 ## Contribute
