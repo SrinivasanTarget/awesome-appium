@@ -202,6 +202,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 ## Cloud
 - [BenchFleet](https://benchfleet.com) - Android phones in the cloud billed by the minute, plus a Hub for your own phones; a GitHub Action starts a phone, installs your APKs and runs tests.
+- [CloudPhoneNav](https://cloudphonenav.com/) - Comparison directory of global Android/iOS cloud phone providers and hosted device farms by use case, platform, automation features, and published pricing.
 - [TestMu AI](https://www.testmuai.com/lambdatest-appium/) - AI-native cloud testing platform (formerly LambdaTest), run Appium tests in parallel on real Android and iOS devices.
 
 ## Git Books
